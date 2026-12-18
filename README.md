@@ -1,7 +1,7 @@
 # Smart Crop Recommendation System
 
 Rule-based crop suggestions using Python, Streamlit, Pandas, Plotly, SQLite and the OpenWeather API.
-NO use of AI and ML 
+
 
 
 ## How to run (VS Code)
