@@ -1,0 +1,26 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and API secrets
+.env
+.env.*
+.streamlit/secrets.toml.example 
+.streamlit/config.toml
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local database
+smart_crop.db
+EOF
